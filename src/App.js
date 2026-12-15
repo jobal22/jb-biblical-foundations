@@ -1,5 +1,5 @@
 import React from 'react'
-import { BrowserRouter as Router} from "react-router-dom";
+import { BrowserRouter} from "react-router-dom";
 import ScrollToTop from './helper/ScrollToTop';
 import Header from './Components/Header';
 import Footer from './Components/Footer';
@@ -9,7 +9,7 @@ import RootRoutes from './RootRoutes';
 function App() {
 
   return (
-    <Router>
+    <BrowserRouter>
       <ScrollToTop />
       <div className='grid-container'>
         <Header />
@@ -19,7 +19,7 @@ function App() {
         {/* <HomePage /> */}
         <Footer />
       </div>
-    </Router>
+    </BrowserRouter>
   )
 }
 

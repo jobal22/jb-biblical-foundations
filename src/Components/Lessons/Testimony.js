@@ -1,7 +1,6 @@
 import React from 'react'
 import "./Lesson.css"
 import logo from "../../img/Testimony.png"
-import LessonTable from "../LessonTable"
 
 function Testimony() {
   return (
@@ -96,9 +95,6 @@ function Testimony() {
                         </li>
                     </ol>
                 </div>
-            </div>
-            <div className="lesson-main-container-parts">
-                <LessonTable />
             </div>
         </div>
     </div>

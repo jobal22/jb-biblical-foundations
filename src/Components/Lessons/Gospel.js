@@ -1,7 +1,6 @@
 import React from 'react'
 import "./Lesson.css"
 import logo from "../../img/Gospel.png"
-import LessonTable from "../LessonTable"
 
 function Gospel() {
   return (
@@ -79,10 +78,10 @@ function Gospel() {
                                 Scriptures, that he was buried, that he was raised on the third
                                 day in accordance with the Scriptures" - 1 Corinthians 15:3-4</p>
                             <p>God’s solution to our sin problem has always been Jesus. Jesus is the only one able to meet all these requirements.
-                                Jesus is both God and man. Since He is 100% man, He grewtired (John 4:6), hungry (Mark 11:12), and was able to die
+                                Jesus is both God and man. Since He is 100% man, He grew tired (John 4:6), hungry (Mark 11:12), and was able to die
                                 (Romans 8:34). He was tempted (Hebrews 4:15), but He never
                                 sinned (2 Corinthians 5:21). He died for our sins on the cross (1 Corinthians 15:3).</p>
-                            <p>Jesus is also 100% God (Philippians 2:5-6). Before anythingwas created, Jesus existed (John 1:1-2). Before He was born as
+                            <p>Jesus is also 100% God (Philippians 2:5-6). Before anything was created, Jesus existed (John 1:1-2). Before He was born as
                                 a man, He was with God the Father (John 17:5). God the Father
                                 and God the Son are one (John 10:30). This is one of the reasons why the religious leaders of His time wanted to kill
                                 Him (John 10:33). When Jesus died on the cross, death did not
@@ -184,9 +183,6 @@ function Gospel() {
                         </li>
                     </ol>
                 </div>
-            </div>
-            <div className="lesson-main-container-parts">
-                <LessonTable />
             </div>
         </div>
     </div>

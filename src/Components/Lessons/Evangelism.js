@@ -1,7 +1,6 @@
 import React from 'react'
 import "./Lesson.css"
 import logo from "../../img/Evangelism.png"
-import LessonTable from "../LessonTable"
 
 function Evangelism() {
   return (
@@ -243,9 +242,6 @@ function Evangelism() {
                         </li>
                     </ol>
                 </div>
-            </div>
-            <div className="lesson-main-container-parts">
-                <LessonTable />
             </div>
         </div>
     </div>

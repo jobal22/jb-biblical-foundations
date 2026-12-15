@@ -1,9 +1,21 @@
 import React from 'react'
+import { useLocation } from 'react-router-dom';
 import "./Footer.css"
+import LessonTable from './LessonTable'
 
 function Footer() {
+  const { pathname } = useLocation();
+  const narrowPath = pathname.slice(0, pathname.lastIndexOf("/") + 1)
+  console.log(narrowPath)
+
   return (
     <div className='footer'>
+      {narrowPath === '/discipleship/' && (
+        <div className="lesson-main-container-parts">
+            <LessonTable />
+        </div>
+      )}
+        
         <div className='footer-links'>
             <ol>
                 <li>

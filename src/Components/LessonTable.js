@@ -4,24 +4,12 @@ import "./LessonTable.css"
 
 function CustomLink({ to, style, children, ...props }) {
     const pathname = window.location.pathname;
-    const pathId = pathname.split('/').pop();
-    console.log('this is pathname', pathname);
-    console.log('this is pathId', pathId);
-    const art = "gospel";
-    function bob(nark) {
-        if(nark === art){
-            return 'yes';
-        } else {
-            return 'no';
-        }
-    };
-    console.log('this is new function', bob('gospel'));
 
     const isLink = to === pathname;
 
     const combinedStyle = {
         ...style,
-        ...(isLink ? { color: '#af9e7a'} : {}),
+        ...(isLink ? { backgroundColor: '#af9e7a'} : {}),
     };
 
     return (
@@ -37,7 +25,7 @@ function LessonTable() {
     <div className='lessonTable-container'>
         <h2>What's Next</h2>
         <div className='lessonTable-lessons-container'>
-            <CustomLink to={`/discipleship/`} className='lessonTable-lessons-link'>
+            <CustomLink to={`/discipleship`} className='lessonTable-lessons-link'>
                 <div className='lessonTable-lessons'>
                     <h3 >The Overview</h3>
                     <p>View &#8594;</p>

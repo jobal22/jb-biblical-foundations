@@ -1,7 +1,6 @@
 import React from 'react'
 import "./Lesson.css"
 import logo from "../../img/Baptism.png"
-import LessonTable from "../LessonTable"
 
 function Baptism() {
   return (
@@ -71,9 +70,6 @@ function Baptism() {
                         </li>
                     </ol>
                 </div>
-            </div>
-            <div className="lesson-main-container-parts">
-                <LessonTable />
             </div>
         </div>
     </div>
