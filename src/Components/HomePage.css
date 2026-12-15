@@ -14,7 +14,7 @@
 
 .hpWelcome-text {
     background-color: #fafafa;
-    padding: 10px 10px;
+    padding: 10px 20px;
     border-radius: 10px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
 }
@@ -148,5 +148,6 @@
     .hpWelcome-text {
         width: 600px;
         margin: 100px auto;
+        padding: 30px 60px;
     }
 }

@@ -67,7 +67,7 @@ function Discipleship() {
                             <img src={evangelism} alt="evangelism icon" className='item-1'></img>
                             <h3 className='item-2'>Evangelism</h3>
                             <p className='item-3'>This lesson will equip you with basic tools to
-                                share the Gospel and the understanding of the
+                                share the Gospel and help you understand the
                                 importance of evangelizing the lost.</p>
                             <Link to={`/discipleship/evangelism`} className='table-lessons-link item-4'>View Lesson</Link>
                         </div>

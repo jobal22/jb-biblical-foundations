@@ -12,7 +12,7 @@ function HomePage() {
             <img src={mainLogo} alt="main JB logo" />
             <div className='hpWelcome-text'>
                 <h2>Welcome</h2>
-                <p><b>JB Biblical Foundations</b> is designed to help you grow in your relationship with Christ through eight New Believer's Guide lessons.  </p>
+                <p><b>JB Biblical Foundations</b> is designed to help disciples grow in their relationship with Christ through eight New Believer's Guide lessons.  </p>
             </div>
         </section>
         <section>
