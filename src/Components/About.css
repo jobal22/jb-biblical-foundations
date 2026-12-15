@@ -42,3 +42,13 @@
 .ac-text-list-container li h3 {
     margin-bottom: 0;
 }
+
+.aboutBetween {
+    border: 2px solid #af9e7a;
+    border-radius: 40px;
+}
+
+.certLic-link {
+    text-decoration: none;
+    color: #384F5D
+}
