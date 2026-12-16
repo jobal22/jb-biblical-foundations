@@ -1,9 +1,20 @@
 import React from 'react'
+import { useLocation } from 'react-router-dom'
 import "./Lesson.css"
 import logo from "../../img/Gospel.png"
 import Quizzes from '../Quizzes/Quizzes'
+import { lessonQuestions } from '../../data'
 
 function Gospel() {
+    const { pathname } = useLocation();
+    const endPath = pathname.split("/").pop();
+    const questions = lessonQuestions;  
+    
+    //Filter Lesson Questions
+    const filterQuestions = questions.filter(
+        (question) => question.lesson === endPath
+    );
+
   return (
     <div className='lesson-container'>
         <div className='lesson-header-container'>
@@ -186,7 +197,12 @@ function Gospel() {
                 </div>
             </div>
             <div className='lesson-main-quiz-container'>
-                <Quizzes />
+                {filterQuestions.length > 0 && (
+                    <Quizzes 
+                    key={endPath}
+                    questions={filterQuestions}
+                    />
+                )}
             </div>
         </div>
     </div>

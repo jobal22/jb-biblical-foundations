@@ -1,13 +1,13 @@
 import React from 'react'
 import {useParams} from 'react-router-dom'
 // import "./Lesson.css"
-import lessonArray from "../data"
+import {tableContent} from "../data"
 
 function Lesson() {
     //gets the id from the params
     const { lessonId } = useParams()
     //gets the lesson array
-    const lessons = lessonArray.lessons;
+    const lessons = tableContent.lessons;
     //gets the lesson that matches the params id
     const less = lessons.find(lesson => lesson.id == lessonId);
 
