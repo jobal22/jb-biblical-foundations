@@ -29,7 +29,7 @@ function Testimony() {
                 <p>Your testimony is very important. It communicates how the Gospel has personally changed your life.</p>
                 <h2>What is a Testimony and Its Purpose?</h2>
                 <p>A Testimony is a way in which we can communicate/witness about God’s saving power, specifically in our lives. Your testimony communicates the Gospel (Matthew 24:14), shares your salvation story (John 4:39), and highlights God’s greatness (Acts 4:33). God can use our testimony to demonstrate our salvation to other believers (Galatians 1:22-24). He can also use our testimony to allow unbelievers to hear the Gospel (Acts 26:12-29).</p>
-                <p>There are at least three major parts to a believer’s testimony: 1) Your life before salvation, 2) How you got saved, and 3) Your life with Christ. A testimony functions best when it contains Scripture. We tend to focus more on part I of our testimony to highlight how bad we were. However, the most important section of your testimony is part II. This is most important because it contains the Gospel. The Gospel is what the world needs to hear. You will spend the most time sharing this section so your listener(s) can respond to the Gospel message.</p>
+                <p>There are at least three major parts to a believer’s testimony: 1) Your life before salvation, 2) How you got saved, and 3) Your life with Christ. A testimony functions best when it contains Scripture. We tend to focus more on part one of our testimony to highlight how bad we were. However, the most important section of your testimony is part two. This is most important because it contains the Gospel. The Gospel is what the world needs to hear. You will spend the most time sharing this section so your listener(s) can respond to the Gospel message.</p>
                 <p>Let's look at the three parts of a believer's testimony while utilizing Ephesians 2:1-10.</p>
             </div>
             <div className="lesson-main-container-parts">
@@ -39,7 +39,7 @@ function Testimony() {
                         <li className="lesson-main-parts-list">
                             <h3>Your Life Before Christ</h3>
                             <p>As we discussed in the Gospel Lesson, every person has sinned except Jesus. As the Apostle Paul details his testimony in Acts 22:1-22, Acts 26:12-29, and Galatians 1:11-22; 2:1-10, he speaks of his life as an unbeliever. This details his sins and need for Jesus’ salvation.</p>
-                            <p>In Ephesians 2:1-10, Paul provides a template for the believers' testimony. The first three verses detail someone’s life before salvation.  These verses provide a description, the direction, and the destination for unbelievers. The Bible describes a lost person as dead (Ephesians 2:1). Physically, we will all die, but the unbeliever is spiritually dead, separate from God. The unbeliever's direction has to do with the authority they are under and their behavior. The unbeliever lives under the authority of the world, the devil, and the flesh and behaves within the sinful desires of their own will (Ephesians 2:1-3). The wrath of God functions as the destination for unbelievers (Ephesians 2:3). Paul says that those who do not know God and do not obey the gospel of Jesus “will suffer the punishment of eternal destruction, away from the presence of the Lord and from the glory of his might (2 Thessalonians 1:9).</p>
+                            <p>In Ephesians 2:1-10, Paul provides a template for the believers' testimony. The first three verses detail someone’s life before salvation.  These verses provide a description, the direction, and the destination for unbelievers. The Bible describes a lost person as dead (Ephesians 2:1). Physically, we will all die, but the unbeliever is spiritually dead, separated from God. The unbeliever's direction has to do with the authority they are under and their behavior. The unbeliever lives under the authority of the world, the devil, and the flesh and behaves within the sinful desires of their own will (Ephesians 2:1-3). The wrath of God functions as the destination for unbelievers (Ephesians 2:3). Paul says that those who do not know God and do not obey the gospel of Jesus “will suffer the punishment of eternal destruction, away from the presence of the Lord and from the glory of his might (2 Thessalonians 1:9).</p>
                         </li>
                         <li className="lesson-main-parts-list">
                             <h3>How You Got Saved</h3>
@@ -60,7 +60,7 @@ function Testimony() {
             <div className="lesson-main-container-parts">
                 <h2>Testimony Exercise</h2>
                 <p>If you are saved, you have a testimony. This is a personal way to share the Gospel with unbelievers. It lets you share your personal story and how Jesus has specifically changed your life.</p>
-                <p>Write your testimony down on one sheet of paper. Make sure to include all three sections:</p>
+                <p>Write your testimony down. Make sure to include all three sections:</p>
                 <div className='lmcp-exList testimony-unique'>
                     <ol className="lesson-main-parts-order">
                         <li className="lesson-main-parts-list lmcp-exList-parts testimony-bd">
@@ -87,7 +87,7 @@ function Testimony() {
                         </li>
                         <li className="lesson-main-parts-list lmcp-exList-parts lmpo-bible-list-border">
                             <p className='lmcp-bible-header'>Ephesians 2:4-9</p>
-                            <p>"But God, being rich in mercy, because of the great love with which he loved us, 5 even when we were dead in our trespasses, made us alive together with Christ—by grace you have been saved— 6 and raised us up with him and seated us with him in the heavenly places in Christ Jesus, 7 so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. 8 For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, 9 not a result of works, so that no one may boast."</p>
+                            <p>"But God, being rich in mercy, because of the great love with which he loved us, even when we were dead in our trespasses, made us alive together with Christ—by grace you have been saved— and raised us up with him and seated us with him in the heavenly places in Christ Jesus, so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus. For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast."</p>
                         </li>
                         <li className="lesson-main-parts-list lmcp-exList-parts lmpo-bible-list-border">
                             <p className='lmcp-bible-header'>Ephesians 2:10</p>

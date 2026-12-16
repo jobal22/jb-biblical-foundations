@@ -12,6 +12,7 @@ function About() {
           <h1>Dr. Jobal Baldwin</h1>
           <h2>Testimony</h2>
           <p>At the end of 2009, a missions pastor shared the Gospel with me. God allowed me to hear the Gospel, and I chose to repent, believe, and confess Jesus as Lord and Savior. Christ forgave me of my sins and gave me His life. At that moment, I knew my life belonged to God, and it would never be the same. The missions pastor encouraged me towards seminary training after hearing my heart for missions. I was baptized in May 2010. This Gospel speaks of a problem, a solution, and an invitation. The problem is sin. All have sinned against God and are separated from Him. The solution is Jesus' death on the cross for our sins, and His resurrection from the grave on the third day. The invitation is to repent of our sins, believe that Jesus died on the cross and rose from the grave, and confess Jesus as Lord.</p>
+          <hr className='aboutBetween abFirst'/>
           <h2>Education</h2>
           <ul className='ac-text-list-container'>
             <li>

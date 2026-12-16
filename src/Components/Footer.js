@@ -6,7 +6,6 @@ import LessonTable from './LessonTable'
 function Footer() {
   const { pathname } = useLocation();
   const narrowPath = pathname.slice(0, pathname.lastIndexOf("/") + 1)
-  console.log(narrowPath)
 
   return (
     <div className='footer'>
