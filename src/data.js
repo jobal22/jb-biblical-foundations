@@ -192,5 +192,12 @@ export default {
                 answerCont: ""
             }
         }
+    ],
+    questions: [
+        {
+            question: "How many birds do you own?",
+            answer: ["Red", "Black", "Triangle", "3"],
+            correctAnswer:2
+        }
     ]
 }
