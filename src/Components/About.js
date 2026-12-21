@@ -1,5 +1,6 @@
 import React from 'react'
 import profile from "../img/Jobal-photo1.png"
+import epi from "../img/meta-img.png"
 import './About.css'
 
 function About() {
@@ -7,6 +8,7 @@ function About() {
     <div className="about-container">
       <div className='about-detail'>
         <h1>ABOUT</h1>
+        <img src={epi} className='about-img' alt="epaphras meta logo"/>
         <h2>Biblical Training that Helps Believers Stand Mature and Fully Assured in All the Will of God.</h2>
         <p>You may have glanced over Epaphras as you read the Bible, but he is a character worth paying attention to. In Paul’s letters, he paints a wonderful picture of Epaphras as a devoted follower of Christ. Epaphras is someone worth imitating as he imitated Christ through teaching, purpose, and suffering.</p>
         <h3>Teacher:</h3>

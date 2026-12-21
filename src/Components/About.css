@@ -25,6 +25,10 @@
     margin: 30px 0;
 }
 
+.about-img {
+    display: none;
+}
+
 .ac-text-title {
     font-size: 30px;
     text-align: center;
