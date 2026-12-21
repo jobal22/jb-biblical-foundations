@@ -1,13 +1,40 @@
 .about-container {
     width: 80%;
-    margin: 0 auto 20px auto;
+    margin: 100px auto 20px auto;
+}
+
+.about-detail {
+    max-width: 600px;
+    display: block;
+    margin: 0 auto 80px auto;
+}
+
+.about-detail h1, .about-detail h2 {
+    text-align: center;
+}
+
+.about-detail h1 {
+    margin-bottom: 50px;
+}
+
+.about-detail h2 {
+    margin-bottom: 50px;
+}
+
+.about-detail h3 {
+    margin: 30px 0;
+}
+
+.ac-text-title {
+    font-size: 30px;
+    text-align: center;
 }
 
 .ac-img-container img {
     width: 100%;
     max-width: 500px;
     display: block;
-    margin: 50px auto;
+    margin: 80px auto 50px auto;
 }
 
 .ac-text-container {

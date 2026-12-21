@@ -48,7 +48,7 @@ function Baptism() {
                     <ol className="lesson-main-parts-order">
                         <li className="lesson-main-parts-list">
                             <h3>Symbolism</h3>
-                            <p>Our salvation is a gift provided by Jesus through His death, burial, and resurrection (Romans 3:24-26). We received this gift through repentance and belief (Mark 1:15). When we trusted in Jesus, He brought us from death to life (Romans 2:5). Baptism gives a physical representation of a spiritual act. During baptism, you go under water, which represents your sins being buried with Jesus. When you come out of the water, you represent the new life you now have with Jesus (Romans 6:3-4; Colossians 2:11-12). Through baptism, we identify ourselves with Jesus’ death, burial, and resurrection.</p>
+                            <p>Our salvation is a gift provided by Jesus through His death, burial, and resurrection (Romans 3:24-26). We received this gift through repentance and belief (Mark 1:15). When we trusted in Jesus, He brought us from death to life (Romans 2:5). Baptism gives a physical representation of a spiritual act. During baptism, you go under water, which represents your sins being buried with Jesus. When you come out of the water, it represents the new life you now have with Jesus (Romans 6:3-4; Colossians 2:11-12). Through baptism, we identify ourselves with Jesus’ death, burial, and resurrection.</p>
                         </li>
                         <li className="lesson-main-parts-list">
                             <h3>Proclamation</h3>

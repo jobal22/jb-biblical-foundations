@@ -64,7 +64,7 @@ function Evangelism() {
                         <li className="lesson-main-parts-list">
                             <h3>The Command</h3>
                             <p>"Go therefore and make disciples of all nations," Matthew 28:19a</p>
-                            <p>You are equipped to share the Gospel because of God's command to "make disciples". Without the command to "make", we would be doing this on our own strength. However, God has commanded every believer to share the Gospel, and He has equipped every believer to do so.</p>
+                            <p>You are equipped to share the Gospel because of God's command to "make disciples". Without the command to "make", we would be evangelizing in our own strength. However, God has commanded every believer to share the Gospel, and He has equipped every believer to do so.</p>
                         </li>
                     </ol>
                 </div>
@@ -170,29 +170,29 @@ function Evangelism() {
                                 </li>
                                 <li className="lesson-main-parts-list2">
                                   <p>I'm too great a sinner.</p>
-                                  <p>- You may be sharing the Gospel with someone who considers themselves to be too great a sinner. But the truth is that no sin is more powerful than Jesus. Also, we will never be able to get rid of our sin apart from Jesus. We se in the Bible that Jesus saves murderers (1 Timothy 1:15). We also see that Jessu died for us while we were sinners (Romans 5:6-8).</p>
+                                  <p>- You may be sharing the Gospel with someone who considers themselves to be too great a sinner. But the truth is that no sin is more powerful than Jesus. Also, we will never be able to get rid of our sin apart from Jesus. We see in the Bible that Jesus saves murderers (1 Timothy 1:15). We also see that Jesus died for us while we were sinners (Romans 5:6-8).</p>
                                 </li>
                               </ol>
                             <h4>Rejecting the "Solution"</h4>
                               <ol className="lesson-main-parts-order">
                                 <li className="lesson-main-parts-list2">
                                   <p>Who is Jesus?</p>
-                                  <p>- The Word is God and became flesh (John 1:1-18). </p>
-                                  <p>- Jesus is God (Philippians 2:5-6; John 10:33).</p>
-                                  <p>- Jesus is Man (Matthew 1:23).</p>
+                                  <p>- The Word is God and became flesh (John 1:1-18) </p>
+                                  <p>- Jesus is God (Philippians 2:5-6; John 10:33)</p>
+                                  <p>- Jesus is Man (Matthew 1:23)</p>
                                 </li>
                                 <li className="lesson-main-parts-list2">
                                   <p>Why the Cross?</p>
-                                  <p>- The wages of sin is death but God’s gift is eternal life through Jesus (Romans 6:23).</p>
-                                  <p>- Old Testament promise (Genesis 3:15).</p>
-                                  <p>- By His wound we are healed (Isaiah 52:13-15; 53).</p>
-                                  <p>- Christ became a curse for us. (Galatians 3:13). </p>
-                                  <p>- Jesus took our sin to give us His righteousness (2 Corinthians 5:21).</p>
+                                  <p>- The wages of sin is death but God’s gift is eternal life through Jesus (Romans 6:23)</p>
+                                  <p>- Old Testament promise (Genesis 3:15)</p>
+                                  <p>- By His wound we are healed (Isaiah 52:13-15; 53)</p>
+                                  <p>- Christ became a curse for us (Galatians 3:13) </p>
+                                  <p>- Jesus took our sin to give us His righteousness (2 Corinthians 5:21)</p>
                                 </li>
                                 <li className="lesson-main-parts-list2">
                                   <p>Why the Resurrection?</p>
                                   <p>- Fulfill Scripture (1 Corinthians 15:4)</p>
-                                  <p>- Our faith is not in vain (1 Corinthians 15:17).</p>
+                                  <p>- Our faith is not in vain (1 Corinthians 15:17)</p>
                                   <p>- Victory through Christ (1 Corinthians 15:57) </p>
                                   <p>- Shows God’s might (Ephesians 1:19-20) </p>
                                   <p>- Christ is Lord! (Ephesians 1:21-22)</p>
@@ -202,8 +202,8 @@ function Evangelism() {
                               <ol className="lesson-main-parts-order">
                                 <li className="lesson-main-parts-list2">
                                   <p>I'm going to wait (live my life)</p>
-                                  <p>- Man does not know his time of death (Ecclesiastes 9:12). </p>
-                                  <p>- Man dies and then comes judgment (Hebrews 9:27).</p>
+                                  <p>- Man does not know his time of death (Ecclesiastes 9:12) </p>
+                                  <p>- Man dies once and then comes judgment (Hebrews 9:27)</p>
                                 </li>
                                 <li className="lesson-main-parts-list2">
                                   <p>I don't know what I need to do...</p>

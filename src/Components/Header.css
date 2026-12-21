@@ -14,9 +14,10 @@
 
 .navContainer img {
     display: flex;
-    width: 80px;
+    width: 250px;
     /* margin: 0 auto;  */
     padding-top: 10px;
+    padding-left: 10px;
 }
 
 .navbar {
