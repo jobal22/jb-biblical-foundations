@@ -1,7 +1,7 @@
 import React from 'react'
 import { Link } from "react-router-dom";
 import "./Header.css";
-import logo from "../img/White Primary 2.png";
+import logo from "../img/White Primary.png";
 import Menu from './Menu/Menu';
 
 function Header() {
