@@ -258,12 +258,21 @@
 }
 
 .lmpl1 > h3 {
-    padding-top: 40px;
-    padding-bottom: 40px;
-    text-decoration: underline dotted rgba(47, 75, 69) 10px;
-    text-underline-offset: 10px;
-    line-height: 1.8;
+    position: relative;
+    display: table;
+    padding-bottom: 15px;
+    margin-bottom: 50px;
 }
+
+.lmpl1 > h3::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    border-bottom: 10px dotted rgba(47, 75, 69);
+}
+
 
 /* .lmpl2 {
     padding-top: 20px;
