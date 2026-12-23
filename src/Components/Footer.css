@@ -39,14 +39,14 @@
   color: #1E3B2F;
 }
 
-.lesson-main-container-parts {
+.footer-lesson-container-parts {
   width: 80%;
   margin-left: auto;
   margin-right: auto;
   max-width: 800px;
 }
 
-.lesson-main-container-parts > h2{
+.footer-lesson-container-parts > h2{
   text-align: center;
   font-size: 30px;
   margin-top: 80px;

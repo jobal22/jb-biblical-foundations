@@ -43,12 +43,12 @@ function Gospel() {
                 <p>The Gospel is the Good News of Jesus Christ. Jesus died on the cross for the sins of the world. After three days, He rose from the grave. The Gospel shows our sin problem, provides a solution, warns us about God's coming wrath, and invites us to take part in a relationship with God. The Apostle Paul wrote that the Gospel is the power of God for salvation to everyone who believes (Romans 1:16). He says the Gospel is something to be shared, heard, and believed upon (Romans 10:14-15). Everyone should have a chance to hear the Gospel (Matthew 28:18-20). Every follower of Jesus should be sharing the Gospel (Acts 1:8).</p>
                 <p>This Gospel can be viewed in three parts: The Problem, The Solution, and The Invitation.</p>
             </div>
-            <div className="lesson-main-container-parts">
+            <div className="lesson-main-container-parts lmcp1">
                 <h2>Gospel Explanation</h2>
-                <div>
-                    <ol className="lesson-main-parts-order">
-                        <li className="lesson-main-parts-list">
-                            <h3>The Problem: Sin</h3>
+                <div className='lesson-list-container'>
+                    <ol className="lesson-main-parts-order lmpo1">
+                        <li className="lesson-main-parts-list lmpl1">
+                            <h3>1. The Problem: Sin</h3>
                             <p className="lesson-main-parts-verse">
                                 "for all have sinned and fall short of the glory of God" Romans 3:23
                             </p>
@@ -83,8 +83,8 @@ function Gospel() {
                                 met, God declares us to be innocent before Him because of
                                 His righteousness (Romans 3:23-26).</p>
                         </li>
-                        <li className="lesson-main-parts-list">
-                            <h3>The Solution: Jesus</h3>
+                        <li className="lesson-main-parts-list lmpl1">
+                            <h3>2. The Solution: Jesus</h3>
                             <p className="lesson-main-parts-verse">"For I delivered to you as of first importance what I also
                                 received: that Christ died for our sins in accordance with the
                                 Scriptures, that he was buried, that he was raised on the third
@@ -104,8 +104,8 @@ function Gospel() {
                                 to see us as innocent before Him because of His righteousness
                                 (Romans 3: 23-26).</p>
                         </li>
-                        <li className="lesson-main-parts-list">
-                            <h3>The Invitation: Repent & Believe</h3>
+                        <li className="lesson-main-parts-list lmpl1">
+                            <h3>3. The Invitation: Repent & Believe</h3>
                             <p className="lesson-main-parts-verse">"The time is fulfilled, and the kingdom of God is at hand;
                                 repent and believe in the gospel." - Mark 1:15</p>
                             <p className="lesson-main-parts-verse">"...If you confess with your mouth that Jesus is Lord and
@@ -136,32 +136,34 @@ function Gospel() {
                     </ol>
                 </div>
             </div>
-            <div className="lesson-main-container-parts">
+            <div className="lesson-main-container-parts lmcp2">
                 <h2>Examine Your Heart</h2>
-                <p>Have you received God’s free gift of salvation? Often, people confuse the gift of salvation in four ways.</p>
-                <div className='lmcp-exList'>
-                    <ol className="lesson-main-parts-order">
-                        <li className="lesson-main-parts-list lmcp-exList-parts">
-                            <p>Many people believe they are saved because they were born into a Christian family. It is a wonderful blessing to grow up in a home where the parent(s) are believers and build their home on the word of God. However, this does not provide salvation for you. The Christian home can/should provide many opportunities for you to hear the Gospel and trust in Jesus. Just because the people around us are saved does not mean that we are.</p>
-                        </li>
-                        <li className="lesson-main-parts-list lmcp-exList-parts">
-                            <p>Attending Church is another activity that many people believe saves them. Church is the gathering of believers to worship God and serve one another. Attending Church doesn’t confirm salvation for any individual. However, a biblical Church provides opportunities to hear the Gospel so you can place your faith in Jesus as Lord and Savior.</p>
-                        </li>
-                        <li className="lesson-main-parts-list lmcp-exList-parts">
-                            <p>Often, people place their assurance of salvation in their baptism. Baptism is a public profession of your faith in Jesus as the Son of God. It symbolizes the day you repented of your sins and trusted in Jesus. This means infant baptism, or ritual baptism, doesn’t save you. In the Baptism lesson, we will discuss biblical baptism, which takes place after you place your faith in Jesus.</p>
-                        </li>
-                        <li className="lesson-main-parts-list lmcp-exList-parts">
-                            <p>Another unfortunate confusion many have about salvation is that their works or good deeds save them. The Bible thoroughly explains the fact that our deeds have done nothing for us in the context of salvation but separate us from God. Your deeds are not worth placing your faith in. We must place our faith in the work of Jesus Christ.</p>
-                        </li>
-                    </ol>
+                <div className='lesson-list-container1'>
+                    <p>Have you received God’s free gift of salvation? Often, people confuse the gift of salvation in four ways.</p>
+                    <div className='lmcp-exList'>
+                        <ol className="lesson-main-parts-order">
+                            <li className="lesson-main-parts-list lmcp-exList-parts">
+                                <p><b>1.</b> Many people believe they are saved because they were born into a Christian family. It is a wonderful blessing to grow up in a home where the parent(s) are believers and build their home on the word of God. However, this does not provide salvation for you. The Christian home can/should provide many opportunities for you to hear the Gospel and trust in Jesus. Just because the people around us are saved does not mean that we are.</p>
+                            </li>
+                            <li className="lesson-main-parts-list lmcp-exList-parts">
+                                <p><b>2.</b> Attending Church is another activity that many people believe saves them. Church is the gathering of believers to worship God and serve one another. Attending Church doesn’t confirm salvation for any individual. However, a biblical Church provides opportunities to hear the Gospel so you can place your faith in Jesus as Lord and Savior.</p>
+                            </li>
+                            <li className="lesson-main-parts-list lmcp-exList-parts">
+                                <p><b>3.</b> Often, people place their assurance of salvation in their baptism. Baptism is a public profession of your faith in Jesus as the Son of God. It symbolizes the day you repented of your sins and trusted in Jesus. This means infant baptism, or ritual baptism, doesn’t save you. In the Baptism lesson, we will discuss biblical baptism, which takes place after you place your faith in Jesus.</p>
+                            </li>
+                            <li className="lesson-main-parts-list lmcp-exList-parts">
+                                <p><b>4.</b> Another unfortunate confusion many have about salvation is that their works or good deeds save them. The Bible thoroughly explains the fact that our deeds have done nothing for us in the context of salvation but separate us from God. Your deeds are not worth placing your faith in. We must place our faith in the work of Jesus Christ.</p>
+                            </li>
+                        </ol>
+                    </div>
+                    <p>The Apostle John wrote about receiving Jesus by faith (John 1:11-13). We receive Jesus by faith when we repent of our sins and place our trust in Jesus as Lord and Savior. To “repent” means to change your mind or turn away. 
+                        When we repent of sin, we withdraw our faith from anything that is not Jesus. To “believe” means to place your faith in or turn towards. When we believe in Jesus, we place our faith only in Him as Savior (the one who died on the cross and rose from the grave) 
+                        and as Lord (the one who reigns over all things forever). 
+                        We surrender all of ourselves to Him (1 Thessalonians 1:9). A great way to receive the gift of salvation is through prayer. There is no better way to start a relationship with God than by talking to Him. There are many word-for-word prayers to pray called “A Prayer of Salvation.” But I encourage 
+                        you to speak to God about these three things: 1. Your sin – confess your sins to God. Now that you realize that these actions were against God and the very reason Jesus died on the cross, talk to God about your sins and ask for forgiveness (1 John 1:9). 2. Your faith –talk to Jesus about believing in Him that He died on the cross and rose from the grave after three days (Romans 10:9). 3. Your confession – call out to Him as Lord. There is no one like Him, the Forever King (Romans 10:10).</p>
+                    <p>If you have repented, believed, and confessed Jesus as Lord and Savior, then according to Scripture, you are saved. You have the free gift of a forever relationship with God, and your sins (all of them) are forgiven.</p>
+                    <p>If you have not repented, believed, and confessed Jesus as Lord and Savior, then according to Scripture, you are not saved. But today can be the day that you are. What is keeping you from trusting Jesus? I encourage you to examine the importance of that issue against the importance of life with Jesus. Bring this concern to God through prayer and to your pastor or small-group/Sunday School leader.</p>
                 </div>
-                <p>The Apostle John wrote about receiving Jesus by faith (John 1:11-13). We receive Jesus by faith when we repent of our sins and place our trust in Jesus as Lord and Savior. To “repent” means to change your mind or turn away. 
-                    When we repent of sin, we withdraw our faith from anything that is not Jesus. To “believe” means to place your faith in or turn towards. When we believe in Jesus, we place our faith only in Him as Savior (the one who died on the cross and rose from the grave) 
-                    and as Lord (the one who reigns over all things forever). 
-                    We surrender all of ourselves to Him (1 Thessalonians 1:9). A great way to receive the gift of salvation is through prayer. There is no better way to start a relationship with God than by talking to Him. There are many word-for-word prayers to pray called “A Prayer of Salvation.” But I encourage 
-                    you to speak to God about these three things: 1. Your sin – confess your sins to God. Now that you realize that these actions were against God and the very reason Jesus died on the cross, talk to God about your sins and ask for forgiveness (1 John 1:9). 2. Your faith –talk to Jesus about believing in Him that He died on the cross and rose from the grave after three days (Romans 10:9). 3. Your confession – call out to Him as Lord. There is no one like Him, the Forever King (Romans 10:10).</p>
-                <p>If you have repented, believed, and confessed Jesus as Lord and Savior, then according to Scripture, you are saved. You have the free gift of a forever relationship with God, and your sins (all of them) are forgiven.</p>
-                <p>If you have not repented, believed, and confessed Jesus as Lord and Savior, then according to Scripture, you are not saved. But today can be the day that you are. What is keeping you from trusting Jesus? I encourage you to examine the importance of that issue against the importance of life with Jesus. Bring this concern to God through prayer and to your pastor or small-group/Sunday School leader.</p>
             </div>
             <div className="lesson-main-container-parts">
                 <div className='lesson-main-container-bigMoment'>
@@ -177,19 +179,19 @@ function Gospel() {
                     </div>
                 </div>
             </div>
-            <div className="lesson-main-container-parts">
+            <div className="lesson-main-container-parts lmcp3">
                 <h2 className='lmcp-unique-bible-header'>Bible Verses to Know</h2>
-                <div className='lmcp-exList lmpo-bible'>
+                <div className='lmpo-bible'>
                     <ol className="lesson-main-parts-order lmpo-bible-list">
-                        <li className="lesson-main-parts-list lmcp-exList-parts lmpo-bible-list-border">
+                        <li className="lesson-main-parts-list  lmpo-bible-list-border">
                             <p className='lmcp-bible-header'>1 Corinthians 15:3-4</p>
                             <p>"For I delivered to you as of first importance what I also received: that Christ died for our sins in accordance with the Scriptures, that he was buried, that he was raised on the third day in accordance with the Scriptures"</p>
                         </li>
-                        <li className="lesson-main-parts-list lmcp-exList-parts lmpo-bible-list-border">
+                        <li className="lesson-main-parts-list  lmpo-bible-list-border">
                             <p className='lmcp-bible-header'>Romans 6:23</p>
                             <p>"For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord."</p>
                         </li>
-                        <li className="lesson-main-parts-list lmcp-exList-parts lmpo-bible-list-border">
+                        <li className="lesson-main-parts-list lmpo-bible-list-border">
                             <p className='lmcp-bible-header'>Romans 10:9-10</p>
                             <p>"...If you confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved. For with the heart one believes and is justified, and with the mouth one confesses and is saved."</p>
                         </li>

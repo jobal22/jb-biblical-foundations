@@ -10,7 +10,7 @@ function Footer() {
   return (
     <div className='footer'>
       {narrowPath === '/discipleship/' && (
-        <div className="lesson-main-container-parts">
+        <div className="footer-lesson-container-parts">
             <LessonTable />
         </div>
       )}
